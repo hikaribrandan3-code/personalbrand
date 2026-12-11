@@ -4,8 +4,27 @@
 
 .ev-intro .ev-manifesto{color:#f6f3e8;font-weight:800}
 
-.ev-carousel-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:0 0 14px;color:#f4d44c;font-size:11px;font-weight:800;letter-spacing:.14em}.ev-carousel-heading button{border:1px solid #666;background:transparent;color:#f6f3e8;padding:9px 13px;font:inherit;letter-spacing:0;cursor:pointer}.ev-carousel-heading button:focus-visible{outline:2px solid #f4d44c;outline-offset:3px}.ev-carousel{overflow:hidden}.ev-track{display:flex;width:max-content;animation:ev-conveyor 55s linear infinite}.ev-group{display:flex;gap:14px;padding-right:14px}.ev-group .ev-card{width:clamp(190px,17vw,240px);flex:none}.ev-carousel:hover .ev-track,.ev-carousel:focus-within .ev-track,.ev-carousel.is-paused .ev-track{animation-play-state:paused}@keyframes ev-conveyor{to{transform:translateX(-50%)}}@media(max-width:767px){.ev-intro{gap:25px}.ev-intro p{margin:0 0 22px;line-height:1.7}.ev-intro .ev-manifesto{padding:18px 0 0;border-top:1px solid #555;margin-top:28px;margin-bottom:22px}.ev-group{gap:12px;padding-right:12px}.ev-group .ev-card{width:185px}.ev-track{animation-duration:45s}}@media(prefers-reduced-motion:reduce){.ev-carousel{overflow-x:auto}.ev-track{animation:none}.ev-group:nth-child(2){display:none}}
-.ev-carousel{border-radius:18px;overflow:hidden;isolation:isolate}.ev-card{border-radius:14px;overflow:hidden}
 
 .ev-intro h2{font-size:clamp(38px,4.4vw,64px);line-height:1.02;letter-spacing:-.035em}.ev-subtitle{margin:14px 0 0;color:#b9b7ae;font-size:clamp(17px,1.7vw,22px);line-height:1.45}
 @media(max-width:767px){.ev-intro h2{font-size:clamp(38px,10vw,48px);line-height:1.05}.ev-subtitle{font-size:18px;margin-top:12px}}
+
+/* Compact, stationary previews. The full vertical frame is preserved on playback. */
+.engineering-video{padding:clamp(54px,7.5vw,96px) 5vw}
+.ev-intro{margin-bottom:clamp(22px,3.2vw,36px)}
+.ev-work-label{margin:0 0 12px;color:#f4d44c;font-size:11px;font-weight:800;letter-spacing:.14em}
+.ev-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(9px,1.3vw,16px)}
+.ev-grid:focus-visible{outline:2px solid #f4d44c;outline-offset:4px;border-radius:14px}
+.ev-card{border-radius:14px;overflow:hidden}
+.ev-media{aspect-ratio:4/5;max-height:264px}
+.ev-media video{object-fit:contain;background:#111}
+.ev-play span{width:clamp(36px,4vw,48px);height:clamp(36px,4vw,48px)}
+.ev-card-copy{padding:12px 13px 14px}
+.ev-card-copy h3{margin:6px 0 5px;font-size:clamp(14px,1.7vw,19px)}
+.ev-card-copy p{margin:0;font-size:12px;line-height:1.38}
+.ev-note{margin-top:13px}
+@media(max-width:767px){
+  .engineering-video{padding:46px 20px}
+  .ev-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:clamp(132px,39vw,176px);overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-inline:contain;padding-bottom:8px;scrollbar-color:#777 #242424}
+  .ev-card{scroll-snap-align:start}
+  .ev-card-copy{padding:10px 11px 12px}
+}
