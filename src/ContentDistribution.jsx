@@ -11,7 +11,7 @@ const instagramSummary = analytics.instagram['90'];
 // Separate from the historical, PDF-backed Edits reports.
 const instagramMilestone = { views: 1100000, observedOn: '2026-12-10' };
 const countryFlags = { Argentina: '🇦🇷', 'United States': '🇺🇸', India: '🇮🇳', Chile: '🇨🇱', Mexico: '🇲🇽' };
-const profiles = { instagram: 'https://www.instagram.com/builtbyhikari.ai/', tiktok: 'https://www.tiktok.com/@builtbyhikari.ai' };
+const profiles = { instagram: 'https://www.instagram.com/watchhikari/', tiktok: 'https://www.tiktok.com/@builtbyhikari.ai' };
 const format = (n, locale) => n >= 10000 ? `${(n / 1000).toFixed(n % 1000 ? 1 : 0)}K` : n >= 1000 ? `${(n / 1000).toFixed(1)}K` : Math.round(n).toLocaleString(locale);
 const date = (s, locale) => new Date(`${s}T12:00:00`).toLocaleDateString(locale, { month: 'short', day: 'numeric', year: 'numeric' });
 function PlatformIcon({ platform, size = 24 }) {
@@ -81,7 +81,7 @@ export default function ContentDistribution() {
     {platform === 'instagram' && <div className="cd-current">
       <span className="cd-current-icon"><Eye size={21} aria-hidden="true" /></span>
       <strong>{new Intl.NumberFormat(locale, { notation: 'compact', maximumFractionDigits: 1 }).format(instagramMilestone.views)}</strong>
-      <div><span><LocalizedText>30-day Instagram views</LocalizedText></span><small><LocalizedText>Latest snapshot</LocalizedText> · {date(instagramMilestone.observedOn, locale)}</small></div>
+      <div><span><LocalizedText>30-day Instagram views</LocalizedText></span><small><LocalizedText>Historical snapshot</LocalizedText> · {date(instagramMilestone.observedOn, locale)}</small></div>
     </div>}
     <p className="cd-report-label"><LocalizedText>{platform === 'instagram' ? 'Historical Instagram reports' : 'TikTok analytics report'}</LocalizedText></p>
     <div className="cd-report-panel" ref={ref}><div className="cd-account"><div className="cd-account-name"><span className="cd-avatar"><PlatformIcon platform={platform} size={27} /></span><div><strong><LocalizedText>@builtbyhikari.ai</LocalizedText></strong><small>{platform === 'instagram' ? 'Instagram · Exported from Edits' : 'TikTok · Exported analytics'}</small></div></div><div className="cd-range" role="group" aria-label={localizedText("Reporting window")}>{Object.keys(analytics[platform]).map(r => <button key={r} aria-pressed={r === range} onClick={() => setRanges(old => ({ ...old, [platform]: r }))}>{r}D</button>)}</div></div>

@@ -26,7 +26,7 @@ import { FooterQuote } from "./FooterQuote";
 import { useMotionPreference } from "./motion-preferences";
 
 const email = "hikaristudioai@gmail.com";
-const whatsapp = "https://wa.me/543513668122";
+const whatsapp = "https://wa.me/5547988782783";
 const socials = [
   [
     Linkedin,
@@ -135,7 +135,7 @@ export function GlobeJourney() {
         <svg viewBox="0 0 60 40" aria-hidden="true">
           <path d="M42 34Q13 33 12 10m-6 7 6-9 6 8" />
         </svg>
-        <LocalizedText>Building from here.</LocalizedText>
+        <LocalizedText>Previously lived here.</LocalizedText>
       </div>
       <button
         className="route-replay"
@@ -415,7 +415,7 @@ export default function ContactExperience() {
         <footer className="closing-footer">
           <div className="closing-signature">
             <a href="#home"><LocalizedText>Hikari Brandan</LocalizedText></a>
-            <small><LocalizedText>SEATTLE ROOTS. ARGENTINA BASE.</LocalizedText></small>
+            <small><LocalizedText>SEATTLE ROOTS. BRAZIL BASE.</LocalizedText></small>
           </div>
           <FooterQuote />
           <div className="closing-actions">

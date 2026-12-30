@@ -1,0 +1,43 @@
+/* Result-first editorial design using genuine creator source and rendered frames. */
+.clippy-case-study{background:#f7f3eb!important;color:#121210!important;padding:0!important;min-height:0!important;overflow:hidden;isolation:isolate}
+.clippy-sheet{padding:clamp(24px,3.7vw,62px) clamp(18px,4.2vw,68px) 24px;max-width:1640px;margin-inline:auto}
+.clippy-kicker{display:flex;align-items:center;gap:18px;font:800 clamp(13px,1.55vw,25px)/1.05 Display,"Arial Narrow",Arial,sans-serif;letter-spacing:.01em}
+.clippy-rule{height:1px;background:#161610;flex:1;opacity:.45}
+.clippy-main{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:center;gap:clamp(18px,3vw,44px);margin:clamp(24px,4vw,58px) auto 0}
+.clippy-copy h2{display:flex;flex-direction:column;align-items:flex-start;gap:0;font-family:Display,"Arial Narrow",sans-serif;color:#0a0a08;margin:0}
+.clippy-number{font-size:clamp(118px,25vw,385px);font-weight:800;line-height:.76;letter-spacing:-.065em;margin-left:-.045em;white-space:nowrap}
+.clippy-result{font-size:clamp(31px,5vw,76px);line-height:.98;letter-spacing:-.028em;font-weight:800;text-wrap:balance;margin-top:15px}
+.clippy-story{font:700 clamp(17px,2vw,30px)/1.3 Body,Arial,sans-serif;margin-top:clamp(16px,2.5vw,36px)}
+.clippy-intro{font:400 15px/1.55 Body,Arial,sans-serif;max-width:48ch;color:#514d46;margin-top:10px}
+.clippy-visual{display:grid;grid-template-columns:minmax(0,.82fr) 35px minmax(0,1fr);gap:8px;align-items:center;padding:8px 0 0}
+.clippy-raw,.clippy-final{margin:0;min-width:0}
+.clippy-raw-stack{display:grid;gap:5px;margin:10px 6px 12px}
+.clippy-raw-frame{border:5px solid #fff;background:#e6e0d5;color:#a59e91;position:relative;aspect-ratio:1.6;display:grid;place-items:center;overflow:hidden;box-shadow:0 4px 13px #211b101c}
+.clippy-raw-frame:nth-child(1){transform:rotate(-5deg)}.clippy-raw-frame:nth-child(2){transform:rotate(3deg)}.clippy-raw-frame:nth-child(3){transform:rotate(-3deg)}
+.clippy-raw-frame img{width:100%;height:100%;object-fit:cover;object-position:center 43%;display:block}.clippy-raw-frame span{background:#121210ba;color:white;border-radius:3px;padding:2px 4px;position:absolute;right:6px;bottom:5px;font:700 10px Body,Arial,sans-serif}
+.clippy-visual figcaption{display:flex;flex-direction:column;gap:4px;font:400 10px/1.4 Body,Arial,sans-serif;color:#676158;text-align:center;padding:5px 0;min-height:32px}
+.clippy-visual figcaption strong{font:800 13px/1.2 Display,"Arial Narrow",Arial,sans-serif;color:#121210;letter-spacing:.04em}
+.clippy-arrow{width:100%;color:#171713}
+.clippy-device{border:3px solid #53514d;border-radius:clamp(18px,3vw,42px);padding:5px;background:#141410;box-shadow:0 12px 24px #211c1438;transform:rotate(2deg)}
+.clippy-device-screen{aspect-ratio:9/16;position:relative;overflow:hidden;border-radius:clamp(13px,2.5vw,34px);background:linear-gradient(150deg,#37362f,#1e1d19);display:flex;justify-content:center;align-items:center;padding:0;color:#f7f3eb}
+.clippy-notch{position:absolute;top:7px;left:34%;right:34%;height:7px;border-radius:99px;background:#080807}
+.clippy-watch{display:flex;align-items:center;flex-direction:column;gap:10px;text-align:center;font:700 12px/1.35 Body,Arial,sans-serif;color:inherit;text-decoration:none;padding:14px 4px}
+.clippy-watch:hover{color:#ffe100}
+.clippy-preview-label{position:absolute;bottom:12px;text-align:center;font:400 10px/1.35 Body,Arial,sans-serif;color:#c9c5ba;max-width:90%}
+.clippy-proof-strip{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:clamp(14px,2vw,27px) clamp(18px,4.2vw,68px);background:#0b0b09;color:#fff;font:800 clamp(24px,4.9vw,74px)/.98 Display,"Arial Narrow",Arial,sans-serif;letter-spacing:-.025em}
+.clippy-proof-strip>div{display:flex;align-items:center;flex-wrap:wrap;gap:0 .25em}
+.clippy-beta{background:#ffe100;color:#0c0c08;padding:.45em .57em;font-size:clamp(15px,2.2vw,31px);line-height:1;letter-spacing:0;white-space:nowrap}
+.clippy-footnotes{display:flex;justify-content:space-between;gap:18px;padding:18px clamp(18px,4.2vw,68px) 28px;color:#615e55;font:400 11px/1.5 Body,Arial,sans-serif;max-width:1640px;margin:auto}
+.clippy-footnotes strong{color:#151511;font-weight:700}.clippy-footnotes>div{flex:1}
+@media(max-width:767px){.clippy-main{grid-template-columns:1fr;gap:18px;margin-top:26px}.clippy-number{font-size:clamp(120px,41vw,240px);line-height:.8}.clippy-kicker{font-size:14px;gap:10px}.clippy-result{font-size:clamp(31px,10.5vw,52px);margin-top:10px}.clippy-story{font-size:19px;margin-top:18px}.clippy-intro{font-size:14px}.clippy-visual{max-width:490px;margin:auto;width:100%;grid-template-columns:minmax(0,.8fr) 29px minmax(0,1fr)}.clippy-proof-strip{flex-wrap:wrap;font-size:clamp(25px,7vw,42px);gap:11px}.clippy-beta{font-size:16px}.clippy-footnotes{display:grid;gap:12px}.clippy-sheet{padding-bottom:20px}.clippy-visual figcaption{min-height:36px}}
+@media(max-width:360px){.clippy-number{font-size:135px}.clippy-result{font-size:30px}}
+
+.clippy-edited-frame{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}.clippy-evidence-link{display:inline-flex;align-items:center;gap:3px;color:#151511;text-decoration:underline;text-underline-offset:2px}
+
+.clippy-social{border-top:1px solid #17171322;margin:0 auto;padding:18px clamp(18px,4.2vw,68px) 24px;max-width:1640px;display:flex;align-items:center;gap:20px}
+.clippy-social>strong{font:800 14px/1.1 Display,"Arial Narrow",Arial,sans-serif;letter-spacing:.04em;white-space:nowrap}
+.clippy-social>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;flex:1}
+.clippy-social a{display:flex;align-items:center;gap:8px;min-height:42px;border:1px solid #17171322;padding:9px 11px;color:#151511;text-decoration:none;font:700 12px/1.15 Body,Arial,sans-serif;transition:background .15s ease,color .15s ease}
+.clippy-social a svg:first-child{flex:none}.clippy-social a svg:last-child{margin-left:auto;flex:none}
+.clippy-social a:hover,.clippy-social a:focus-visible{background:#151511;color:#fff;outline:2px solid #151511;outline-offset:2px}
+@media(max-width:767px){.clippy-social{display:block}.clippy-social>strong{display:block;margin-bottom:12px}.clippy-social>div{grid-template-columns:repeat(2,minmax(0,1fr))}.clippy-social a{min-height:44px}}

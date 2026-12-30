@@ -1,3 +1,4 @@
+import ClippyCaseStudy from "./ClippyCaseStudy";
 import EngineeringVideo from "./EngineeringVideo";
 import { LocalizedText, localizedHref, localizedText, useLanguage } from "./i18n";
 import { useMotionPreference } from "./motion-preferences";
@@ -309,7 +310,7 @@ function Hero() {
             transition={{ delay: 0.1 }}
           >
             <LocalizedText>PRODUCT-FOCUSED FULL-STACK DEVELOPER</LocalizedText> <span>·</span> <LocalizedText>RAISED IN SEATTLE</LocalizedText> <span>·</span>{" "}
-            <LocalizedText>BASED IN ARGENTINA</LocalizedText>
+            <LocalizedText>BASED IN BALNEÁRIO CAMBORIÚ, BRAZIL</LocalizedText>
           </motion.div>
           <h1>
             {[
@@ -356,7 +357,7 @@ function Hero() {
             </span>
             <span>
               <Globe2 />
-              <LocalizedText>Based in Argentina</LocalizedText>
+              <LocalizedText>Based in Balneário Camboriú, Brazil</LocalizedText>
             </span>
           </div>
           <div className="hero-cta">
@@ -470,7 +471,7 @@ function UGC({ onOpen }) {
   return (
     <section
       className="project-section dark ugc-section"
-      id="projects"
+      id="ugc-camera"
       ref={ref}
     >
       <DeferredBackground className="food-backdrop" />
@@ -1417,14 +1418,14 @@ function Contact() {
                 </External>
               </div>
               <External
-                href="https://wa.me/543513668122"
+                href="https://wa.me/5547988782783"
                 className="mobile-whatsapp"
               >
                 <WhatsAppIcon size={18} /> <LocalizedText>WhatsApp</LocalizedText> <ArrowUpRight size={13} />
               </External>
               <LanguageFlags />
-              <a className="phone-link" href="tel:+543513668122">
-                +54 351 366 8122 <ArrowUpRight size={13} />
+              <a className="phone-link" href="tel:+5547988782783">
+                +55 47 98878-2783 <ArrowUpRight size={13} />
               </a>
             </div>
           </div>
@@ -1540,6 +1541,7 @@ function App() {
       </header>
       <main>
         <Hero />
+        <ClippyCaseStudy />
         <UGC onOpen={setProject} />
         <MenuTap onOpen={setProject} />
         <FoodSpot onOpen={setProject} />

@@ -34,7 +34,7 @@ export default function MontajCreatorSection() {
             {["Startup UGC + product demos", "AI-assisted editing + motion", "English + Spanish content"].map((item) => <li key={item}><span><Check size={17} strokeWidth={2.6} /></span><LocalizedText>{item}</LocalizedText></li>)}
           </ul>
           <div className="mc-note"><span><LocalizedText>Real footage. Real products.</LocalizedText><br /><LocalizedText>Edited with AI.</LocalizedText></span><svg viewBox="0 0 100 50" aria-hidden="true"><path d="M4 8c20 36 57 38 87 8m-25 2 27-12-7 26" /></svg></div>
-          <a className="mc-instagram" href="https://www.instagram.com/builtbyhikari.ai/" target="_blank" rel="noreferrer"><Instagram size={24} /><span><LocalizedText>See what I’m making</LocalizedText></span><ArrowUpRight size={21} /></a>
+          <a className="mc-instagram" href="https://www.instagram.com/watchhikari/" target="_blank" rel="noreferrer"><Instagram size={24} /><span><LocalizedText>See what I’m making</LocalizedText></span><ArrowUpRight size={21} /></a>
           <p className="mc-topics"><LocalizedText>Demos · Founder stories · Launch content</LocalizedText></p>
         </div>
 

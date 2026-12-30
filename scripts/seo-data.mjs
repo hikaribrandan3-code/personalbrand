@@ -2,7 +2,7 @@ import { projectPaths } from '../src/projectPaths.js';
 export const origin = 'https://personalbrand-one-nu.vercel.app';
 export const identity = {
   name: 'Hikari Brandan', jobTitle: 'AI Product Developer',
-  description: 'AI Product Developer and product builder raised in Seattle and based in Córdoba, Argentina. Available remotely; native English and Spanish.',
+  description: 'AI Product Developer and product builder raised in Seattle and based in Balneário Camboriú, Brazil. Available remotely; native English and Spanish.',
   image: '/assets/mobile/hikari-roots-portrait.jpg',
   sameAs: ['https://www.linkedin.com/in/daiske-brandan-726656323/', 'https://github.com/hikaribrandan3-code'],
 };

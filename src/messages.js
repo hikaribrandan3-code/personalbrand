@@ -427,7 +427,7 @@ export const messages = {
     "wrap opportunity-grid": "wrap opportunity-grid",
     "contact-section mobile-closing": "contact-section mobile-closing",
     "wrap contact-inner": "wrap contact-inner",
-    "tel:+543513668122": "tel:+543513668122",
+    "tel:+5547988782783": "tel:+5547988782783",
     "brand footer-brand": "brand footer-brand",
     "(max-width: 767px)": "(max-width: 767px)",
     ".review-track-inner, .cloud-drift, .bulb-glow, .product-dna path": ".review-track-inner, .cloud-drift, .bulb-glow, .product-dna path",
@@ -1776,7 +1776,7 @@ export const messages = {
     "wrap opportunity-grid": "envuelve la cuadrícula de oportunidades",
     "contact-section mobile-closing": "sección-contacto-cierre-movil",
     "wrap contact-inner": "envolver contacto interno",
-    "tel:+543513668122": "tel:+543513668122",
+    "tel:+5547988782783": "tel:+5547988782783",
     "brand footer-brand": "marca pie de página-marca",
     "(max-width: 767px)": "(ancho máximo: 767 px)",
     ".review-track-inner, .cloud-drift, .bulb-glow, .product-dna path": ".review-track-inner, .cloud-drift, .bulb-glow, .product-dna ruta",
@@ -3152,7 +3152,7 @@ export const messages = {
     "wrap opportunity-grid": "embrulhar grade de oportunidades",
     "contact-section mobile-closing": "fechamento móvel da seção de contato",
     "wrap contact-inner": "embrulhar contato interno",
-    "tel:+543513668122": "tel:+543513668122",
+    "tel:+5547988782783": "tel:+5547988782783",
     "brand footer-brand": "marca rodapé-marca",
     "(max-width: 767px)": "(largura máxima: 767px)",
     ".review-track-inner, .cloud-drift, .bulb-glow, .product-dna path": ".review-track-inner, .cloud-drift, .bulb-glow, caminho .product-dna",
@@ -4172,4 +4172,26 @@ Object.assign(messages["pt-BR"], {
   "Montaj speeds up the rest.": "O Montaj acelera o resto.",
   "final cut": "edição final",
   "(short-form ready)": "(pronta para redes)",
+});
+
+Object.assign(messages["es"], {
+  "BASED IN BALNEÁRIO CAMBORIÚ, BRAZIL": "CON BASE EN BALNEÁRIO CAMBORIÚ, BRASIL",
+  "Based in Balneário Camboriú, Brazil": "Con base en Balneário Camboriú, Brasil",
+  "SEATTLE ROOTS. BRAZIL BASE.": "RAÍCES DE SEATTLE. BASE EN BRASIL.",
+  "Hikari Brandan, raised in Seattle, Washington, and building from Balneário Camboriú, Brazil": "Hikari Brandan, criado en Seattle, Washington, y trabajando desde Balneário Camboriú, Brasil",
+  "Previously lived here.": "Viví aquí antes.",
+  "Historical snapshot": "Registro histórico",
+  "AI Product Developer and product builder raised in Seattle and based in Balneário Camboriú, Brazil. Available remotely; native English and Spanish.": "Desarrollador de productos de IA, criado en Seattle y con base en Balneário Camboriú, Brasil. Disponible para trabajo remoto; inglés y español nativos.",
+  "Hikari Brandan is an AI Product Developer and product builder based in Balneário Camboriú, Brazil. Explore UGC Camera, MenuTap, FoodSpot Mobile, independent macOS apps and real-world business execution.": "Hikari Brandan desarrolla productos de IA en Balneário Camboriú, Brasil. Explora UGC Camera, MenuTap, FoodSpot Mobile y apps de macOS."
+});
+
+Object.assign(messages["pt-BR"], {
+  "BASED IN BALNEÁRIO CAMBORIÚ, BRAZIL": "COM BASE EM BALNEÁRIO CAMBORIÚ, BRASIL",
+  "Based in Balneário Camboriú, Brazil": "Com base em Balneário Camboriú, Brasil",
+  "SEATTLE ROOTS. BRAZIL BASE.": "RAÍZES DE SEATTLE. BASE NO BRASIL.",
+  "Hikari Brandan, raised in Seattle, Washington, and building from Balneário Camboriú, Brazil": "Hikari Brandan, criado em Seattle, Washington, e trabalhando em Balneário Camboriú, Brasil",
+  "Previously lived here.": "Morei aqui antes.",
+  "Historical snapshot": "Registro histórico",
+  "AI Product Developer and product builder raised in Seattle and based in Balneário Camboriú, Brazil. Available remotely; native English and Spanish.": "Desenvolvedor de produtos de IA, criado em Seattle e com base em Balneário Camboriú, Brasil. Disponível para trabalho remoto; inglês e espanhol nativos.",
+  "Hikari Brandan is an AI Product Developer and product builder based in Balneário Camboriú, Brazil. Explore UGC Camera, MenuTap, FoodSpot Mobile, independent macOS apps and real-world business execution.": "Hikari Brandan desenvolve produtos de IA em Balneário Camboriú, Brasil. Conheça UGC Camera, MenuTap, FoodSpot Mobile e apps para macOS."
 });
