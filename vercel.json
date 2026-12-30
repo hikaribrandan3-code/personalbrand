@@ -72,6 +72,13 @@
       }
     },
     {
+      "src": "^/clippy/(Clippy-Triumph-(?:edited-12|raw-front|raw-interior|raw-side)\\.jpg)$",
+      "dest": "/clippy/$1",
+      "headers": {
+        "Cache-Control": "public, max-age=86400"
+      }
+    },
+    {
       "src": "^/(robots\\.txt|sitemap\\.xml|favicon\\.svg|Hikari_Brandan_Resume\\.pdf)$",
       "dest": "/$1"
     },
